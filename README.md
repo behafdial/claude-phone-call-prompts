@@ -58,3 +58,10 @@ Have a call prompt that works well for an Indian errand? Open a pull request wit
 [CC BY 4.0](LICENSE). Use, change and share the prompts; credit "Dial by Behaf" with a link to https://www.behaf.co/dial.
 
 Dial by Behaf works with Claude, ChatGPT and Gemini. It is not made or endorsed by Anthropic, OpenAI or Google.
+
+<img src="assets/nvidia-inception-program-badge.svg" alt="NVIDIA Inception program member badge" height="40">
+
+Behaf is a member of NVIDIA Inception.
+
+<sub>© 2025 NVIDIA, the NVIDIA logo, and NVIDIA Inception are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries.</sub>
+
